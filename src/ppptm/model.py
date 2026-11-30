@@ -269,9 +269,13 @@ class Model:
     auto_update
         Whether the Liesel graph updates automatically.
     centered, scaled
-        Whether to center and scale the intermediate spline distribution using its
-        finite-bound raw moments; both default to ``False``. These do not guarantee
-        the parametric response mean or variance after a nonlinear parametric inverse.
+        Whether to center and scale the intermediate spline distribution; both default
+        to ``False``. When both are ``True``, the spline layer does not change the mean
+        and standard deviation of the marginal distribution. Note that this comes at the
+        price of two numerical integrations per location, so it might slow down
+        fitting and evaluating the model. It also changes the meaning of the tails of
+        the distribution. For more details, see
+        https://doi.org/10.48550/arXiv.2609.02662
 
     Attributes
     ----------
