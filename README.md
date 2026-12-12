@@ -73,6 +73,11 @@ Brachem, J., Wiemann, P.F.V., & Katzfuss, M. (2026). Data-Efficient Generative
 Modeling of Non-Gaussian Global Climate Fields via Scalable Composite
 Transformations. *arXiv*. https://doi.org/10.48550/arXiv.2602.23311
 
+## Funding
+
+Funded by the Deutsche Forschungsgemeinschaft (DFG, German Research
+Foundation) – Project number 443179956.
+
 ## License
 
 `ppptm` is distributed under the terms of the [MIT License](LICENSE).
