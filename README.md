@@ -75,8 +75,10 @@ Transformations. *arXiv*. https://doi.org/10.48550/arXiv.2602.23311
 
 ## Funding
 
-Funded by the Deutsche Forschungsgemeinschaft (DFG, German Research
-Foundation) – Project number 443179956.
+Development of `ppptm` was partly funded by the Deutsche Forschungsgemeinschaft
+(DFG, German Research Foundation) – Project number 443179956. Johannes Brachem
+also received support from the German Academic Exchange Service (DAAD)
+through a research scholarship.
 
 ## License
 
